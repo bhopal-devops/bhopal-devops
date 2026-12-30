@@ -34,7 +34,3 @@
 ```[cite: 1]
 
 ---
-
-Once you commit this `README.md`, refresh **[https://github.com/bhopal-devops](https://github.com/bhopal-devops)**—recruiters will immediately see your enterprise AWS scale, your 20% FinOps impact, and two live green CI badges right above your 4 pinned repositories.
-
-Would you like to write the **2-project resume & Naukri section** next, or jump into **Week 3 (GitHub Actions OIDC + Amazon Bedrock FinOps)**?
